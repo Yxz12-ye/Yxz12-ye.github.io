@@ -1,1 +1,0 @@
-import{q as e}from"./theme.DCMduFwO.js";var t=e({defaults:{"@type":`PostalAddress`}});export{t as addressResolver};

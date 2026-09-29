@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.yexkr.top/</id>
     <title>Yexkr的博客</title>
-    <updated>2026-09-12T10:46:43.156Z</updated>
+    <updated>2026-09-29T15:21:23.837Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Yexkr</name>
@@ -15,6 +15,23 @@
     <logo>https://pic1.imgdb.cn/item/683a6b0758cb8da5c81e771d.jpg</logo>
     <icon>https://blog.yexkr.top/favicon.svg</icon>
     <rights>CC BY-NC-SA 4.0 2026 © Yexkr</rights>
+    <entry>
+        <title type="html"><![CDATA[使用ESP32S3+W5500实现有线唤醒]]></title>
+        <id>https://blog.yexkr.top/posts/2026/esp32s3_w5500_wol</id>
+        <link href="https://blog.yexkr.top/posts/2026/esp32s3_w5500_wol"/>
+        <updated>2026-09-29T23:00:00.000Z</updated>
+        <content type="html"><![CDATA[<h1>使用ESP32S3+W5500实现有线唤醒</h1>
+<h2>前言</h2>
+<p>上一篇<a href="/posts/2026/esp32s3_wol">使用ESP32S3实现Wake On Lan</a>的结尾留了个尾巴: 电脑长时间休眠后唤不醒, 当时怀疑是无线唤醒本身的问题, 顺手写了句&quot;等后面有钱买树莓派了再说吧&quot;</p>
+<p>这事就一直搁在心里, 直到前段时间翻购物车, 才发现 W5500 模块才二三十块, 还是自带变压器和 RJ45 的那种, 那还买什么树莓派, 直接开造!</p>
+<br/><p>访问 <a href="https://blog.yexkr.top/posts/2026/esp32s3_w5500_wol" target="_blank">https://blog.yexkr.top/posts/2026/esp32s3_w5500_wol</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Yexkr</name>
+            <email>i@valaxy.site</email>
+            <uri>https://valaxy.site</uri>
+        </author>
+        <published>2026-09-29T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[学习记录]]></title>
         <id>https://blog.yexkr.top/posts/2026/Learning_Record</id>
