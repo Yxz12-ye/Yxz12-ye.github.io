@@ -1,0 +1,1 @@
+import{Y as e}from"./theme.CJdyKWAv.js";var t=e({defaults:{"@type":`AggregateRating`}});export{t as aggregateRatingResolver};

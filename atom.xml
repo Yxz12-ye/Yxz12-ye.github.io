@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.yexkr.top/</id>
     <title>Yexkr的博客</title>
-    <updated>2026-09-29T15:21:23.837Z</updated>
+    <updated>2026-10-28T04:52:19.511Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Yexkr</name>
@@ -15,6 +15,22 @@
     <logo>https://pic1.imgdb.cn/item/683a6b0758cb8da5c81e771d.jpg</logo>
     <icon>https://blog.yexkr.top/favicon.svg</icon>
     <rights>CC BY-NC-SA 4.0 2026 © Yexkr</rights>
+    <entry>
+        <title type="html"><![CDATA[逆向获取狼途T88电量(通过HID)]]></title>
+        <id>https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery</id>
+        <link href="https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery"/>
+        <updated>2026-10-26T18:40:46.000Z</updated>
+        <content type="html"><![CDATA[<h1>逆向获取狼途T88电量(通过HID)</h1>
+<h2>概述</h2>
+<p>笔者刚买了狼途 T88, 在 B 站上看到有人借助 AI 逆向官方驱动, 拿到私有协议后成功读出了键盘电量. 不过每把键盘的协议都不太一样, 网上也没人做过这把键盘的驱动逆向, 那就由我来试一下吧.</p>
+<br/><p>访问 <a href="https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery" target="_blank">https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Yexkr</name>
+            <email>i@valaxy.site</email>
+            <uri>https://valaxy.site</uri>
+        </author>
+        <published>2026-10-26T18:40:46.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[使用ESP32S3+W5500实现有线唤醒]]></title>
         <id>https://blog.yexkr.top/posts/2026/esp32s3_w5500_wol</id>
