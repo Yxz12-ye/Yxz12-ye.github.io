@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.yexkr.top/</id>
     <title>Yexkr的博客</title>
-    <updated>2026-10-28T04:52:19.511Z</updated>
+    <updated>2026-12-10T11:02:57.545Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Yexkr</name>
@@ -15,6 +15,25 @@
     <logo>https://pic1.imgdb.cn/item/683a6b0758cb8da5c81e771d.jpg</logo>
     <icon>https://blog.yexkr.top/favicon.svg</icon>
     <rights>CC BY-NC-SA 4.0 2026 © Yexkr</rights>
+    <entry>
+        <title type="html"><![CDATA[如何在安卓端使tailscale和梯子共存]]></title>
+        <id>https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist</id>
+        <link href="https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist"/>
+        <updated>2026-12-10T17:01:14.000Z</updated>
+        <content type="html"><![CDATA[<h1>如何在安卓端使tailscale和梯子共存</h1>
+<h2>前言</h2>
+<p>安卓上有个很烦的限制: 同一时间只能有一个 app 占用系统 VPN. 我平时既要开梯子去看外网, 又要开 Tailscale 去链接虚拟局域网里的各种设备, 结果就是两个 app 互相踢, 开了一个另一个立刻断, 一天下来光切来切去就够烦的了</p>
+<p>当然最简单的方法就是, 谁要用就切谁, 后来实在受不了, 就去问 AI 有没有办法让这两个东西共存</p>
+<p>AI 给的答案是: 得换一个<strong>内核本身支持 Tailscale</strong> 的客户端, 让 Tailscale 和机场节点跑在同一个 tun 里, 这样系统层面只看到一个 VPN. 目前这么干的开源内核主要是两个, <strong>sing-box</strong> 和 <strong>Mihomo</strong></p>
+<p>顺着这个思路, 我想起了之前装过又吃灰的 FlClash(一开始是觉得 FlClash 界面好看才下载的)</p>
+<br/><p>访问 <a href="https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist" target="_blank">https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Yexkr</name>
+            <email>i@valaxy.site</email>
+            <uri>https://valaxy.site</uri>
+        </author>
+        <published>2026-12-10T17:01:14.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[逆向获取狼途T88电量(通过HID)]]></title>
         <id>https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery</id>

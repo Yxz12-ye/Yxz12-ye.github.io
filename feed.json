@@ -11,6 +11,18 @@
     },
     "items": [
         {
+            "id": "https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist",
+            "content_html": "<h1>如何在安卓端使tailscale和梯子共存</h1>\n<h2>前言</h2>\n<p>安卓上有个很烦的限制: 同一时间只能有一个 app 占用系统 VPN. 我平时既要开梯子去看外网, 又要开 Tailscale 去链接虚拟局域网里的各种设备, 结果就是两个 app 互相踢, 开了一个另一个立刻断, 一天下来光切来切去就够烦的了</p>\n<p>当然最简单的方法就是, 谁要用就切谁, 后来实在受不了, 就去问 AI 有没有办法让这两个东西共存</p>\n<p>AI 给的答案是: 得换一个<strong>内核本身支持 Tailscale</strong> 的客户端, 让 Tailscale 和机场节点跑在同一个 tun 里, 这样系统层面只看到一个 VPN. 目前这么干的开源内核主要是两个, <strong>sing-box</strong> 和 <strong>Mihomo</strong></p>\n<p>顺着这个思路, 我想起了之前装过又吃灰的 FlClash(一开始是觉得 FlClash 界面好看才下载的)</p>\n<br/><p>访问 <a href=\"https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist\" target=\"_blank\">https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist</a> 阅读全文。</p>",
+            "url": "https://blog.yexkr.top/posts/2026/tailscale_and_vpn_coexist",
+            "title": "如何在安卓端使tailscale和梯子共存",
+            "date_modified": "2026-12-10T17:01:14.000Z",
+            "date_published": "2026-12-10T17:01:14.000Z",
+            "author": {
+                "name": "Yexkr",
+                "url": "https://valaxy.site"
+            }
+        },
+        {
             "id": "https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery",
             "content_html": "<h1>逆向获取狼途T88电量(通过HID)</h1>\n<h2>概述</h2>\n<p>笔者刚买了狼途 T88, 在 B 站上看到有人借助 AI 逆向官方驱动, 拿到私有协议后成功读出了键盘电量. 不过每把键盘的协议都不太一样, 网上也没人做过这把键盘的驱动逆向, 那就由我来试一下吧.</p>\n<br/><p>访问 <a href=\"https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery\" target=\"_blank\">https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery</a> 阅读全文。</p>",
             "url": "https://blog.yexkr.top/posts/2026/reverse_langtu_t88_hid_battery",
